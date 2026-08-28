@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my page design</title>
+    <link rel="stylesheet" href="mainstye.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-con">
+                <div class="logo"><a href="#">logo</a></div>
+                <ul class="menu">
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li><a href="">สินค้า/บรีการ</a></li>
+                    <li><a href="">เกี่ยวกับเรา</a></li>
+                    <li><a href="">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="main">
+        
+    <div><img src="https://s.isanook.com/gu/0/ui/5/26750/274998__20012014024222.jpg" alt=""></div>
+    
+    </section>
+    <section class="section">
+  <div class="container">
+
+    <!-- ชื่อเมนู -->
+    <div class="section-title">
+      <h1>ส้มตำ</h1>
+    </div>
+
+    <!-- แถบข้อมูล -->
+    <div class="section-bar">
+
+      <!-- ดาว -->
+      <div class="rating">
+        ⭐⭐⭐⭐⭐ <span>5 / 5</span>
+      </div>
+
+      <!-- tag -->
+      <div class="tag">
+        <span>อาหารไทย</span>
+        <span>รสจัด</span>
+      </div>
+
+    </div>
+
+    <!-- กล่องข้อมูล -->
+    <div class="info-box">
+      <div class="box">⏱ ใช้เวลา <br>30 นาที</div>
+      <div class="box">📊 ความยาก <br><b>ง่าย</b></div>
+      <div class="box">👥 สำหรับ <br>2 คน</div>
+    </div>
+
+  </div>
+        <div class="section-ssss"></div>
+</section>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Tom Yum Menu</title>
+
+</head>
+<body>
+
+<div class="menu-header" onclick="toggleMenu()">
+  <div>ส่วนประกอบส้มตำ</div>
+  <div class="menu-arrow">⌄</div>
+</div>
+
+<div class="menu-content" id="menuBox">
+
+  <div class="menu-item"><span>มะละกอดิบขูด</span><span>2 ถ้วย</span></div>
+  <div class="menu-item"><span>แครอท (ใส่เพิ่ม)</span><span>1/2 ถ้วย</span></div>
+  <div class="menu-item"><span>มะเขือเทศ</span><span>3 ลูก</span></div>
+  <div class="menu-item"><span>ถั่วฝักยาว</span><span>3 เส้น</span></div>
+  <div class="menu-item"><span>พริกขี้หนู</span><span>5–10 เม็ด</span></div>
+  <div class="menu-item"><span>กระเทียม</span><span>3 กลีบ</span></div>
+  <div class="menu-item"><span>น้ำปลา</span><span>2 ช้อนโต๊ะ</span></div>
+  <div class="menu-item"><span>น้ำตาลปี๊บ</span><span>1 ช้อนโต๊ะ</span></div>
+  <div class="menu-item"><span>น้ำมะนาว</span><span>2 ช้อนโต๊ะ</span></div>
+  <div class="menu-item"><span>ถั่วลิสงคั่ว</span><span>2 ช้อนโต๊ะ</span></div>
+  <div class="menu-item"><span>กุ้งแห้ง</span><span>1 ช้อนโต๊ะ</span></div>
+
+</div>
+
+<script>
+function toggleMenu() {
+  const header = document.querySelector(".menu-header");
+  const menu = document.getElementById("menuBox");
+
+  header.classList.toggle("active");
+
+  if (menu.style.display === "block") {
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "block";
+  }
+}
+</script>
+
+</body>
+
+
+<div class="tmx-title">วิธีการทำส้มตำ</div>  
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); margin-left: 100px; gap: 30px;">
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      1. เตรียมวัตถุดิบ (5–10 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ขูดมะละกอเป็นเส้น</li>
+      <li>หั่นมะเขือเทศเป็นชิ้น</li>
+      <li>หั่นถั่วฝักยาว</li>
+      <li>ปอกกระเทียม</li>
+      <li>เตรียมพริกขี้หนู</li>
+      <li>คั่วถั่วลิสง</li>
+      <li>เตรียมน้ำปรุง</li>
+    </ul>
+  </div>
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      2. โขลกพริก + เครื่องปรุง (2–3 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ใส่พริกขี้หนูลงครก</li>
+      <li>ใส่กระเทียม</li>
+      <li>โขลกพอหยาบ</li>
+      <li>ใส่น้ำตาลปี๊บ</li>
+      <li>ใส่น้ำปลา</li>
+      <li>บีบมะนาว</li>
+      <li>คลุกให้เข้ากัน</li>
+    </ul>
+  </div>
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      3. ใส่มะละกอ (2–3 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ใส่มะละกอลงครก</li>
+      <li>ใส่ถั่วฝักยาว</li>
+      <li>ใส่มะเขือเทศ</li>
+      <li>ตำเบา ๆ ให้เข้ากัน</li>
+      <li>ไม่ให้เละเกินไป</li>
+      <li>ชิมรส</li>
+      <li>ปรับรสตามชอบ</li>
+    </ul>
+  </div>
+
+</div>
+
+<hr style="width: 90%; border: none; height: 2px; background-color: red; margin: 15px auto;">
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); margin-left: 100px; gap: 30px;">
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      4. คลุก + ใส่กุ้งแห้ง (1–2 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ใส่กุ้งแห้ง</li>
+      <li>คลุกให้เข้ากัน</li>
+      <li>ตำเบา ๆ</li>
+      <li>ให้รสซึมเข้าเส้นมะละกอ</li>
+      <li>ชิมรสอีกครั้ง</li>
+      <li>ปรับความเผ็ด/เปรี้ยว</li>
+      <li>เตรียมจัดจาน</li>
+    </ul>
+  </div>
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      5. ใส่ถั่วลิสง (1 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ใส่ถั่วลิสงคั่ว</li>
+      <li>คลุกเบา ๆ</li>
+      <li>เพิ่มความหอม</li>
+      <li>ไม่ตำแรง</li>
+      <li>รักษาความกรอบ</li>
+      <li>ชิมรสสุดท้าย</li>
+      <li>พร้อมเสิร์ฟ</li>
+    </ul>
+  </div>
+
+  <div>
+    <h4 style="font-size: 13pt; text-decoration: underline; margin-bottom: 15px;">
+      6. จัดเสิร์ฟ (2 นาที)
+    </h4>
+
+    <ul style="font-size: 10pt;">
+      <li>ตักใส่จาน</li>
+      <li>จัดให้สวยงาม</li>
+      <li>โรยถั่วลิสงเพิ่ม</li>
+      <li>เสิร์ฟทันที</li>
+      <li>ทานคู่ผักสด</li>
+      <li>เผ็ด เปรี้ยว หวาน ครบ</li>
+      <li>พร้อมรับประทาน</li>
+    </ul>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+<div class="footer-top">
+        <div class="conteainer">
+            <div class="footer-top-con">
+                <div class="footer-top-item">
+                    <h4>รายการสินค้าเเละบรีการ</h4>
+                    <div class="footer-top-item-con">
+                        <div class="date">
+                            ก.ค <br>
+                            24
+                        </div>
+                        <div class="info">
+                            <span class="info-title">Lorem ipsum dolor sit amet.</span>
+                            <span class="info-desc">Lorem ipsum dolor sit amet, consectetur adipisicing.</span>
+                        </div>
+                    </div>
+                    <div class="footer-top-item-con">
+                        <div class="date">
+                            ก.ค <br>
+                            24
+                        </div>
+                        <div class="info">
+                            <span class="info-title">Lorem ipsum dolor sit amet.</span>
+                            <span class="info-desc">Lorem ipsum dolor sit amet, consectetur adipisicing.</span>
+                        </div>
+                    </div>
+                    <div class="footer-top-item-con">
+                        <div class="date">
+                            ก.ค <br>
+                            24
+                        </div>
+                        <div class="info">
+                            <span class="info-title">Lorem ipsum dolor sit amet.</span>
+                            <span class="info-desc">Lorem ipsum dolor sit amet, consectetur adipisicing.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-top-item">
+                    <h4>เกี่ยวกับเรา</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                <div class="footer-top-item">
+                    <h4>social link</h4>
+                    <p>Facebook</p>
+                    <p>twitter</p>
+                    <p>Google</p>
+                </div>
+            </div>
+        </div>
+    </div>                 
+    <div class="footer-buttom">copyright 2023, All reservad Tech Digitel STU</div>
+    
+</body>

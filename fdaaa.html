@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai Food Menu</title>
+
+<style>
+body {
+    font-family: "Itim", sans-serif;
+    margin: 0;
+}
+
+/* NAV */
+.category-bar {
+    background: #fff3e0;
+    padding: 15px 0;
+}
+
+.category-bar .container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.category-bar a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.category-bar a.active {
+    background: #ff6b35;
+    color: white;
+}
+
+/* CONTENT */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.content-con {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.content-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.content-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.content-item h4 {
+    margin: 10px;
+}
+
+.content-item p {
+    margin: 0 10px 10px;
+    font-size: 14px;
+}
+
+.content-btn {
+    display: block;
+    margin: 10px;
+    text-align: center;
+    background: #ff6b35;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- CATEGORY -->
+<div class="category-bar">
+<div class="container">
+
+<a href="#" class="active" onclick="setCategory(this,'all'); return false;">ทั้งหมด</a>
+<a href="#" onclick="setCategory(this,'tom'); return false;">ต้ม</a>
+<a href="#" onclick="setCategory(this,'noodle'); return false;">เส้น</a>
+<a href="#" onclick="setCategory(this,'curry'); return false;">แกง</a>
+<a href="#" onclick="setCategory(this,'spicy'); return false;">อีสาน</a>
+
+</div>
+</div>
+
+<!-- FOOD -->
+<div class="container">
+<div class="content-con">
+
+<!-- 1 -->
+<div class="content-item" data-category="tom">
+<img src="https://th.bing.com/th/id/R.7a2608378b1d55e921291fa5071fbc0a?rik=KrM2ZAUpHyDiyw&pid=ImgRaw&r=0">
+<h4>ต้มยำกุ้ง</h4>
+<p>ซุปกุ้งรสเผ็ดเปรี้ยว</p>
+<a class="content-btn" href="#">ดูเมนู</a>
+</div>
+
+<!-- 2 -->
+<div class="content-item" data-category="noodle">
+<img src="https://cdn77-s3.lazycatkitchen.com/wp-content/uploads/2021/01/healthier-vegan-pad-thai-macro-800x1200.jpg">
+<h4>ผัดไทย</h4>
+<p>เส้นผัดซอสเข้มข้น</p>
+<a class="content-btn" href="#">ดูเมนู</a>
+</div>
+
+<!-- 3 -->
+<div class="content-item" data-category="curry">
+<img src="https://www.fooddealoem.com/wp-content/uploads/2023/06/roti-green-curry-with-chicken.jpg">
+<h4>แกงเขียวหวาน</h4>
+<p>แกงกะทิหอมเครื่องแกง</p>
+<a class="content-btn" href="#">ดูเมนู</a>
+</div>
+
+<!-- 4 -->
+<div class="content-item" data-category="spicy">
+<img src="https://tse1.mm.bing.net/th/id/OIP.S-PmKTvgk76TMtHKYz-uEQHaHa">
+<h4>ส้มตำ</h4>
+<p>สลัดมะละกอรสจัด</p>
+<a class="content-btn" href="#">ดูเมนู</a>
+</div>
+
+</div>
+</div>
+
+<script>
+function setCategory(el, category) {
+
+    // active menu
+    document.querySelectorAll('.category-bar a')
+    .forEach(a => a.classList.remove('active'));
+
+    el.classList.add('active');
+
+    // filter food
+    const items = document.querySelectorAll('.content-item');
+
+    items.forEach(item => {
+
+        if (category === 'all' || item.dataset.category === category) {
+            item.style.display = "block";
+            item.style.opacity = 0;
+            item.style.transform = "translateY(10px)";
+
+            setTimeout(() => {
+                item.style.transition = "0.3s";
+                item.style.opacity = 1;
+                item.style.transform = "translateY(0)";
+            }, 50);
+
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ต้มยำกุ้ง</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+/* header */
+.header {
+  background: #fff5f5;
+  border: 1px solid #ff4d4f;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #ff4d4f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header:hover {
+  background: #ffecec;
+  box-shadow: 0 4px 10px rgba(255, 77, 79, 0.2);
+}
+
+.arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.header.active .arrow {
+  transform: rotate(180deg);
+}
+
+/* content */
+.content {
+  display: none;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* item */
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header" onclick="toggleMenu()">
+  <div>ส่วนประกอบต้มยำกุ้ง</div>
+  <div class="arrow">⌄</div>
+</div>
+
+<div class="content" id="menu">
+  <div class="item"><span>กุ้ง</span><span>10 ตัว</span></div>
+  <div class="item"><span>น้ำซุป</span><span>2 ถ้วย</span></div>
+  <div class="item"><span>เห็ด</span><span>100 กรัม</span></div>
+  <div class="item"><span>มะนาว</span><span>2 ลูก</span></div>
+  <div class="item"><span>น้ำปลา</span><span>2 ช้อนโต๊ะ</span></div>
+  <div class="item"><span>น้ำพริกเผา</span><span>1 ช้อนโต๊ะ</span></div>
+  <div class="item"><span>นมข้นจืด</span><span>2 ช้อนโต๊ะ</span></div>
+  <div class="item"><span>น้ำตาล</span><span>1 ช้อนชา</span></div>
+  <div class="item"><span>ตะไคร้</span><span>2 ต้น</span></div>
+  <div class="item"><span>ข่า</span><span>3 แว่น</span></div>
+  <div class="item"><span>ใบมะกรูด</span><span>4 ใบ</span></div>
+  <div class="item"><span>พริกขี้หนู</span><span>5 เม็ด</span></div>
+</div>
+
+<script>
+function toggleMenu() {
+  const header = document.querySelector(".header");
+  const menu = document.getElementById("menu");
+
+  header.classList.toggle("active");
+
+  if (menu.style.display === "block") {
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>วิธีทำต้มยำกุ้ง</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+/* header */
+.method-header {
+  background: #fff5f5;
+  border: 1px solid #ff4d4f;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #ff4d4f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.method-header:hover {
+  background: #ffecec;
+  box-shadow: 0 4px 10px rgba(255, 77, 79, 0.2);
+}
+
+/* arrow */
+.method-arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.method-header.active .method-arrow {
+  transform: rotate(180deg);
+}
+
+/* content */
+.method-content {
+  display: none;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+  width: 90%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* step */
+.method-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.method-item:last-child {
+  border-bottom: none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="method-header" onclick="toggleMethod()">
+  <div>วิธีทำต้มยำกุ้ง</div>
+  <div class="method-arrow">⌄</div>
+</div>
+
+<div class="method-content" id="methodBox">
+  <div class="method-item"><span>1</span><span>ต้มน้ำซุปให้เดือด</span></div>
+  <div class="method-item"><span>2</span><span>ใส่ตะไคร้ ข่า ใบมะกรูด</span></div>
+  <div class="method-item"><span>3</span><span>ใส่เห็ดและกุ้ง</span></div>
+  <div class="method-item"><span>4</span><span>ปรุงน้ำปลา น้ำพริกเผา น้ำตาล</span></div>
+  <div class="method-item"><span>5</span><span>ปิดไฟแล้วใส่มะนาว</span></div>
+</div>
+
+<script>
+function toggleMethod() {
+  const header = document.querySelector(".method-header");
+  const box = document.getElementById("methodBox");
+
+  header.classList.toggle("active");
+
+  if (box.style.display === "block") {
+    box.style.display = "none";
+  } else {
+    box.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🍲 วิธีทำต้มยำกุ้งน้ำข้น (ละเอียด)
+🔪 1. เตรียมวัตถุดิบ
+กุ้ง: ล้างให้สะอาด ตัดหนวด ผ่าหลังเอาเส้นดำออก (จะไม่ขม)
+เห็ด: ล้างแล้วหั่นพอดีคำ
+ตะไคร้: ทุบพอแตก แล้วหั่นท่อน 2–3 นิ้ว
+ข่า: หั่นเป็นแว่นบาง ๆ
+ใบมะกรูด: ฉีกเอาก้านกลางออก
+พริกขี้หนู: บุบพอแตก (เผ็ดมาก/น้อยปรับได้)
+มะนาว: ผ่าครึ่ง เตรียมคั้นน้ำ
+🔥 2. ต้มน้ำซุป
+ใส่น้ำซุป 2 ถ้วยลงหม้อ
+เปิดไฟกลางจนเดือด
+ใส่ ตะไคร้ + ข่า + ใบมะกรูด ลงไป
+ต้มประมาณ 2–3 นาที เพื่อให้กลิ่นสมุนไพรออกมา (น้ำจะหอมมาก)
+🍄 3. ใส่เห็ด
+ใส่เห็ดลงไปก่อน
+ต้มประมาณ 1–2 นาที ให้เห็ดนิ่ม
+🦐 4. ใส่กุ้ง
+ใส่กุ้งลงไป
+ต้มจนกุ้งเปลี่ยนเป็นสีส้ม (ประมาณ 1–2 นาที)
+❗ อย่าต้มนานเกินไป กุ้งจะแข็ง
+🧂 5. ปรุงรส
+
+ใส่ตามลำดับนี้:
+
+น้ำปลา 2 ช้อนโต๊ะ
+น้ำพริกเผา 1 ช้อนโต๊ะ (เพิ่มความข้นและสีสวย)
+น้ำตาล 1 ช้อนชา
+
+คนให้เข้ากัน แล้วชิมเบื้องต้น
+
+🥛 6. ทำให้น้ำข้น
+ใส่นมข้นจืด 2 ช้อนโต๊ะ
+คนเบา ๆ ให้เข้ากัน
+น้ำซุปจะเริ่มข้นและสีส้มสวย
+🍋 7. ปรุงเปรี้ยว (สำคัญ!)
+ปิดไฟก่อน
+ค่อยใส่น้ำมะนาว (จาก 2 ลูก)
+👉 การใส่ตอนปิดไฟจะทำให้หอมและไม่ขม
+🌶️ 8. ใส่พริกและชิมรส
+ใส่พริกขี้หนูบุบ
+ชิมรสชาติ
+เค็ม → เพิ่มน้ำปลา
+เปรี้ยว → เพิ่มมะนาว
+เผ็ด → เพิ่มพริก
+กลมกล่อม → เติมน้ำตาลนิดเดียว
+🍽️ 9. จัดเสิร์ฟ
+ตักใส่ชาม
+โรยผักชี (ถ้ามี)
+เสิร์ฟร้อน ๆ พร้อมข้าวสวย 🍚
+
+
+
+
+
+
+
+
+
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+
+  <!-- เนื้อหาที่ 1 -->
+  <div style="border: 1px solid #ccc; padding: 10px;">
+    <h4>🔪 1. เตรียมวัตถุดิบ</h4>
+    <ul>
+      <li>กุ้ง: ล้างและผ่าหลัง</li>
+      <li>เห็ด: หั่นพอดีคำ</li>
+      <li>ตะไคร้: ทุบแล้วหั่น</li>
+      <li>ข่า: หั่นบาง</li>
+    </ul>
+  </div>
+
+  <!-- เนื้อหาที่ 2 -->
+  <div style="border: 1px solid #ccc; padding: 10px;">
+    <h4>🔥 2. ต้มน้ำซุป</h4>
+    <p>
+      ใส่น้ำ 2 ถ้วย ต้มจนเดือด<br>
+      ใส่ตะไคร้ ข่า ใบมะกรูด<br>
+      ต้ม 2–3 นาทีให้หอม
+    </p>
+  </div>
+
+  <!-- เนื้อหาที่ 3 -->
+  <div style="border: 1px solid #ccc; padding: 10px;">
+    <h4>🍄 3. ใส่เห็ด</h4>
+    <p>
+      ใส่เห็ดลงไป<br>
+      ต้ม 1–2 นาทีจนเห็ดนิ่ม
+    </p>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+🍲 วิธีการทำต้มยำกุ้งน้ำข้น
+🔪 1. เตรียมวัตถุดิบ
+กุ้ง: ล้างให้สะอาด ตัดหนวด ผ่าหลังเอาเส้นดำออก
+เห็ด: ล้างแล้วหั่นพอดีคำ
+ตะไคร้: ทุบพอแตก แล้วหั่นท่อน 2–3 นิ้ว
+ข่า: หั่นเป็นแว่นบาง ๆ
+ใบมะกรูด: ฉีกเอาก้านกลางออก
+พริกขี้หนู: บุบพอแตก
+มะนาว: ผ่าครึ่ง เตรียมคั้นน้ำ
+🔥 2. ต้มน้ำซุป
+ใส่น้ำซุปลงหม้อ
+เปิดไฟกลาง
+รอให้น้ำเดือด
+ใส่ตะไคร้
+ใส่ข่า
+ใส่ใบมะกรูด
+ต้มให้หอมสมุนไพร
+🍄 3. ใส่เห็ด
+ใส่เห็ดลงไป
+คนเบา ๆ
+ต้มประมาณ 1–2 นาที
+ให้เห็ดนิ่ม
+ดูดน้ำซุป
+ไม่ต้องต้มนาน
+เตรียมใส่กุ้ง
+🦐 4. ใส่กุ้ง
+ใส่กุ้งลงหม้อ
+รอให้กุ้งเปลี่ยนสี
+คนเบา ๆ
+ต้ม 1–2 นาที
+กุ้งสุกกำลังดี
+อย่าต้มนาน
+กุ้งจะเด้งหวาน
+🧂 5. ปรุงรส + น้ำข้น
+ใส่น้ำปลา
+ใส่น้ำพริกเผา
+ใส่น้ำตาล
+คนให้เข้ากัน
+ใส่นมข้นจืด
+น้ำเริ่มข้น
+ชิมรสปรับตามชอบ
+🍋 6. ปรุงเปรี้ยว + เสิร์ฟ
+ปิดไฟก่อน
+ใส่น้ำมะนาว
+ใส่พริกบุบ
+คนเบา ๆ
+ชิมรสอีกครั้ง
+ปรับรสให้กลมกล่อม
+ตักเสิร์ฟร้อน ๆ 🍲

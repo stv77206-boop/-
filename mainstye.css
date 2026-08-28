@@ -1,0 +1,486 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+nav {
+    padding: 1rem;
+    background: linear-gradient(135deg, #ff4d4d, #ff7a18);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+}
+
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a{
+    font-size: 2rem;
+    color: #000000;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li{
+    margin: 0 1rem;
+}
+
+.menu li a {
+    font-size: 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "Itim", cursive;
+}
+
+.maincontent{
+    background-color: #d16767;
+    background: linear-gradient(1deg, #ffffff, #eea16b);
+}
+
+.maincontent-con{
+    display: flex;
+}
+
+.maincontent-info{
+    width: 100%;
+    padding: 2rem;
+}
+
+
+.maincontent-info h3{
+    font-family: "Itim", cursive;
+    font-size: 2rem;
+}
+
+.maincontent-info p{
+    font-size: 1rem;
+    margin: 1rem 0;
+    font-family: "Itim", cursive;
+    
+}
+
+
+
+.content-item {
+    display: none;
+}
+
+
+
+
+.content {
+  background: #f5f5f5;
+  padding: 40px 0;
+}
+
+/* container กลางหน้า */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* หัวข้อ */
+.content-header h2 {
+  color: red;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.content-header p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* เส้นแดง */
+.content-header {
+  border-bottom: 4px solid red;
+  padding-bottom: 15px;
+}
+
+/* แถบเมนู */
+.category-bar {
+  background: linear-gradient(135deg, #ff8181, #ff974d);
+  padding: 20px;
+  border-radius: 0 0 50px 50px;
+  
+}
+
+/* ปุ่ม */
+.category-bar .container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ปุ่มปกติ */
+.category-bar a {
+  text-decoration: none;
+  color: #000;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+/* ปุ่ม active */
+.category-bar a.active {
+  background: red;
+  color: #fff;
+}
+
+/* hover */
+.category-bar a:hover {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+
+.container-title h3 {
+    color: #000;
+    font-size: 2rem;
+    
+}
+
+
+
+
+
+
+.maincontent-img img{
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+    border-radius: 50px;
+    
+    
+}
+
+
+.content-con{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    column-gap: 2rem;
+}
+.content-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+}
+
+.content-item h4{
+    margin-top: 1rem;
+}
+
+.content-item p{
+    margin: 1rem 0;
+}
+
+.content-item a{
+    display: inline-block;
+    color: #fff;
+    background-color: chocolate;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+     display: inline-block;
+    transition: 0.3s;
+    margin-top: auto;
+
+}
+.content-item a:hover {
+    background-color: rgb(119, 35, 7); /* ตอนเอาเมาส์ไปชี้ */
+}
+
+.footer-top{
+    margin-top: 2rem;
+    padding: 3rem;
+    background-color: rgba(0, 0, 0, 0.863);
+    color: #fff;
+}
+.footer-top-con{
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   column-gap: 2rem;
+}
+.footer-top-item-con{
+    display: flex;
+    margin: 1rem 0;
+}
+.footer-top-item-con .date{
+    background-color: #fff;
+    color: black;
+    padding: 2.5rem;
+    border-radius: 5sx;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.footer-top-item:nth-child(2) h4,
+.footer-top-item:nth-child(3) h4{
+    margin-bottom: 1rem;
+}
+
+.footer-buttom{
+    background-color: #afacac;
+    padding: 1rem;
+    text-align: center;
+}
+
+.main {
+  width: 100%;
+  max-width: 1920px;
+  min-height: 600px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+
+
+.section {
+  padding: 50px 0;
+  background: #f9f9f9;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ชื่อ */
+.section-title h1 {
+  color: red;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* แถบด้านบน */
+.section-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* ดาว */
+.rating {
+  color: red;
+  font-size: 18px;
+}
+
+/* tag */
+.tag span {
+  border: 1px solid red;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.info-box {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  
+}
+
+/* กล่อง */
+.box {
+  border: 1px solid red;
+  border-radius: 15px;
+  padding: 20px;
+  width: 160px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* hover */
+.box:hover {
+  background: red;
+  color: white;
+}
+.section-ssss{
+     border-bottom: 4px solid red;
+  padding-bottom: 15px;
+}
+
+
+
+/* ทั้งหน้า */
+body {
+  background: #fff;
+  margin: 0;
+}
+
+
+
+/* header */
+.menu-header {
+  background: #fff5f5;
+  border: 1px solid #ff4d4f;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #ff4d4f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 1000%;
+  max-width: 1000px;
+  margin: 20px auto;
+
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-header:hover {
+  background: #ffecec;
+  box-shadow: 0 4px 10px rgba(255, 77, 79, 0.2);
+}
+
+/* arrow */
+.menu-arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.menu-header.active .menu-arrow {
+  transform: rotate(180deg);
+}
+
+/* content */
+.menu-content {
+  display: none;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+  width: 1000%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* item */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+
+
+
+
+.วิธีทำ {
+  background: #fff5f5;
+  border: 1px solid #ff4d4f;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #ff4d4f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 500%;
+  max-width: 500px;
+  margin: 20px auto;
+
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+
+
+
+
+
+
+body {
+  font-family: sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+/* 📦 กล่องหลัก */
+.tmx-howto {
+  width: 100%;        /* 🔥 เต็มจอ */
+  max-width: none;    /* ❌ เอากรอบออก */
+  padding: 20px;
+}
+
+/* 🍲 หัวข้อ */
+.tmx-title {
+  margin-left: 100px;
+  background: #fff5f5;
+  border: 1px solid #ff4d4f;
+  border-radius: 999px;
+  padding: 12px 20px;
+  color: #ff4d4f;
+  
+
+  display: inline-block; /* ✔ ไม่เพี้ยน */
+  font-weight: 600;
+  margin-bottom: 15px
+
+}
+
+.tmx-howto h3 {
+  margin: 20px 0 5px 0;
+}
+
+.tmx-howto ul {
+  padding-left: 25px;
+}
+
+.tmx-howto li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.tmx-howto hr {
+  border: none;
+  border-top: 1px solid red;
+  margin: 20px 0;
+}
+
